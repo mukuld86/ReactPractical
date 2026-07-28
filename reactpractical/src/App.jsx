@@ -1,13 +1,11 @@
 import './App.css'
-import Employee from './Employee'
-
+// import Employee from './Employee'
+import MyCounter from './MyCounter.jsx'
 function App() {
 
   return (
       <>
-          <Employee name="Mukul"/>
-          <Employee name="Ritik" />
-          <Employee name="Varun" />
+          <MyCounter/>
       </>
   )
 }
