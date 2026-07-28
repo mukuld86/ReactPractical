@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ReactPractical/reactpractical.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
